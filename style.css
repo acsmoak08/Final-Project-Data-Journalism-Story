@@ -21,8 +21,12 @@ figcaption {
     margin-top: 5px;
 }
 body {
-font-family: Georgia, "Times New Roman", sans-serif;
+font-family: Georgia, "Times New Roman", serif;
 line-height: 1.6;
+}
+
+h1, h2, .byline, figcaption, .chart-note {
+    font-family: Arial, Helvetica, sans-serif;
 }
 h1 {
     font-size: 32px;
