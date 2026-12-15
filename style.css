@@ -32,6 +32,13 @@ h1 {
     font-size: 32px;
     font-weight: bold;
 }
+.subhead {
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 18px;
+    color: #444;
+    line-height: 1.4;
+    margin: 0 0 15px;
+}
 .byline {
     font-size: 14px;
     color: #666;
