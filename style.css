@@ -35,7 +35,9 @@ h1 {
 .byline {
     font-size: 14px;
     color: #666;
+    padding-bottom: 15px;
     margin-bottom: 20px;
+    border-bottom: 1px solid #dddddd;
 }
 p {
     font-size: 16px;
